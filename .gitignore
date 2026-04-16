@@ -1,0 +1,5 @@
+venv/
+data/plantvillage dataset/
+data/plantvillage-dataset.zip
+__pycache__/
+*.keras
